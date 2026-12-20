@@ -3,7 +3,7 @@
 
 package:
   name: r-ez
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cdb0f15b53a462343129264f4507448169cf7c0d6a6c7185411f07e16f611bc3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
